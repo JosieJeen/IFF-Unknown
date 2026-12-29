@@ -1,0 +1,26 @@
+I want to first develop the instruments/systems with GODOT script. After that, I need to add them all to a fighter jet cockpit on the little instrument displays. When that is set, I need to develop controls and gameplay ability for a jetcraft, so flight, rolls, turns, acceleration, deceleration, stalling, going up, going down. Then I need to develop the map, a giant mountain valley, that in the final mission transitions to a small narrow canyon at the foot of the mountain range leading to the military base. I need to develop collision with the plane to the terrain.
+
+After that, I need to develop ai/enemies, and missile projections that spawn and follow the plane through the map. Develop collision/damage for the enemy/ai planes and missiles that can damage the plane if they hit, or if I crash into another jet.
+
+Furthermore, I need to develop ai planes that are friendly or neutral, they need to act somewhat similar to the enemy jets, but with random traits that can be observed to be human/friendly. Attacking them, turns them fully into enemies, since the human jet pilots will assume you're a goop monster if you attack randomly.
+
+By not shooting those planes down, and shorting counter missiles at enemy monsters shooting missiles at them, the ai will begin following you, sometimes shooting missiles at enemy goop planes that initiate an attack on you, can miss the enemy easily since their instruments are damaged.
+
+Develop the goop creature that grows and spreads on the cockpit, and develops gross mutations the longer you stare at it through the glass, with small drips of its liquid entering through the cracks. If damage happens, the cockpit glass can crack, letting in more goop.
+
+Sporadic comm traffic can be heard, calls for help, monster noises, random aircontrol terms and readouts, screaming, crying.
+
+\--- Develop a Radar simulator.------- makes a circular radar like submarine sonar or jet radar that tracks moving objects, their projected direction, speed, elevation. And blares/flashes when the object gets within a couple rings of the main center radar point \_--------- Simple Artificial Horizon Instrument, \_----- showing angle of the plane., a artificial horizon, shows pitch/tilt/roll of plane \_------- Plane compass ------- Shows the direction/heading of the plane \------- Vertical speed indicator --------- Shows the vertical speed of the plane \------ Elevation/Altimeter Instrument ----- a clear indication of the elevation/Altitude of the plane \---------- Map Radar ----------- Simple map layout, to look like a radar system instrument.
+
+\_---------- Lidar System. --------------- A secondary tool, after a couple missions, the map will become unusable, making it so you must use a Lidar system to determine the available turns ahead. Timed with the missile system, meaning you can't fire while the lidar scan happens. When active, the missile tracker/plane tracker instrument is temporary disabled, and switched out with a lidar scanner. \---------CockPit View ------------ The game begins with a clear cockpit, allowing you to use and see outside normally, but as the story progredses, and you shoot down more of what you assume to be enemy fighter planes, "black soot" from the blown up planes begin to pour into the glass, until The glass is completely covered in a mysterious liquid, meaning the player can't use it to fly and see the enemies. The player is now forced to fully rely on the radar system to dodge missiles, use the flares, target planes in front.
+
+All while not looking at the growing liquid, slowly begining to spill into the cockpit. Since you notice tiny eyes appearing in the "black soot". Staring at the eyes for too long makes them grow, and the the cockpit begins to become more hazy.
+
+But by looking at the eyes just enough without pushing it, can unlock something. The radar begins to note down improvements. The radar can track the estimated projectile movement of the missiles, the tracking cone/angle of the planes to allow you to stay out of the zone. But you notice something... The enemy fighter jets aren't jets.... Their all just big clumps of the weird black liquid with giant eyes... The same enemy fighter jets... Weren't enemies, they were neutrals also facing the black soot, fighting the "enemies" on radar since they were unable to see the planes through the glass, and since comms are down. Until they stared for too long at the eyes, that the liquid took complete control.
+
+Now with limited missile left, you must decide wether to never stare at the eyes, not gaining the abilities, or to stare right until the edge. For without them, you might end up shooting down a fighter jet that's still normal, or you might confuse one of the monsters for a friendly and keep them alive.
+
+You must pass the canyon, and head to the military base, leading any stragglers/other jets along with you, not knowing if you are helping the master or helping a human. For you are the only one left with functional instruments and lidar. (You can mark an object on the radar with different colors, blue for friendly, red for enemy, and yellow for unknown/uncertain)
+
+
+
