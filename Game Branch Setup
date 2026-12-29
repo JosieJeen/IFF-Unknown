@@ -1,0 +1,78 @@
+Current Game File Branch Setup for res: in GODOT Engine.
+
+
+res://
+├── icon.svg
+├── project.godot
+├── shared/
+│   ├── telemetry_bus.gd
+│   └── schemas/
+│       └── telemetry_snapshot.json
+├── aircraft/
+│   ├── flight_telemetry/
+│   │   └── flight_telemetry_sim.gd
+│   ├── jet_controls/
+│   │   └── jet_controls.gd
+│   └── terrain_collider/
+│       └── terrain_collider.gd
+├── instruments/
+│   ├── artificial_horizon/
+│   │   ├── artificial_horizon_sim.gd
+│   │   └── artificial_horizon_view.tscn
+│   ├── compass/
+│   │   ├── compass_sim.gd
+│   │   └── compass_view.tscn
+│   ├── altimeter/
+│   │   ├── altimeter_sim.gd
+│   │   └── altimeter_view.tscn
+│   ├── vsi/
+│   │   ├── vsi_sim.gd
+│   │   └── vsi_view.tscn
+│   ├── stall_margin/
+│   │   ├── stall_margin_sim.gd
+│   │   └── stall_margin_view.tscn
+│   ├── radar_sonar/
+│   │   ├── radar_sonar_sim.gd
+│   │   └── radar_sonar_view.tscn
+│   ├── map_radar/
+│   │   ├── map_radar_sim.gd
+│   │   └── map_radar_view.tscn
+│   ├── lidar_scanner/
+│   │   ├── lidar_scanner_sim.gd
+│   │   └── lidar_scanner_view.tscn
+│   ├── rwr_threat_ring/
+│   │   ├── rwr_threat_ring_sim.gd
+│   │   └── rwr_threat_ring_view.tscn
+│   ├── canopy_annunciator/
+│   │   ├── canopy_annunciator_sim.gd
+│   │   └── canopy_annunciator_view.tscn
+│   └── fuel_munition_skew/
+│       ├── fuel_munition_skew_sim.gd
+│       └── fuel_munition_skew_view.tscn
+├── systems/
+│   ├── gaze_eyes_goop/
+│   │   └── gaze_eyes_goop_sim.gd
+│   └── comms_audio_dsp/
+│       ├── comms_audio_dsp_sim.gd
+│       └── comms_bus_layout.tres
+├── ai/
+│   ├── missile_guidance/
+│   │   └── missile_guidance_sim.gd
+│   └── squadron_iff/
+│       └── squadron_iff_sim.gd
+├── campaign/
+│   ├── campaign_director/
+│   │   └── campaign_director_sim.gd
+│   └── telemetry_blackbox/
+│       └── telemetry_blackbox.gd
+├── cockpit/
+│   ├── cockpit_rig.tscn
+│   ├── viewport_router.gd
+│   └── canopy_glass.gdshader
+├── worlds/
+│   ├── mountain_valley.tscn
+│   ├── canyon_transition.tscn
+│   └── military_base_approach.tscn
+└── tests/
+    └── test_primary_instruments.gd
+```[cite: 25, 26]
